@@ -62,7 +62,7 @@ United Nations Environment Programme (UNEP)",,,,,line
 #12-8-1,notstarted,"UNESCO Education Sector, Division for Peace and Sustainable Development, Section of Education for Sustainable Development (UNESCO-ED/PSD/ESD)
 UNESCO Institute for Statistics (UNESCO-UIS)
 Global Education Monitoring Report",,,,,line
-#12-a-1,notstarted,International Renewable Energy Agency (IRENA),,,,,line
+#12-a-1,complete,International Renewable Energy Agency (IRENA),,,,Watts per capita; megawatts,bar
 #12-b-1,notstarted,The World Tourism Organization (UN Tourism),,,,,line
 #12-c-1,notstarted,United Nations Environment Programme (UNEP),,,,,line
 #13-1-1,notstarted,United Nations Office for Disaster Reduction (UNDRR),,,,,line
@@ -115,7 +115,7 @@ UN Environment Programme",,,,,line
 #16-10-1,notstarted,"Office of the United Nations High Commissioner for Human Rights (OHCHR) United Nations Educational, Scientific and Cultural Organization (UNESCO) International Labour Organization (ILO)",,,,,line
 #16-10-2,notstarted,"United Nations Educational, Scientific and Cultural Organization (UNESCO)",,,,,line
 #16-2-1,notstarted,United Nations Children&apos;s Fund (UNICEF),,,,,line
-#16-2-2,notstarted,United Nations Office on Drugs and Crime (UNODC),,,,,line
+#16-2-2,complete,United Nations Office on Drugs and Crime (UNODC),,,,"Number of detected victims; victims per 100,000 population",bar
 #16-2-3,notstarted,United Nations Children&apos;s Fund (UNICEF),,,,,line
 #16-3-1,notstarted,United Nations Office on Drugs and Crime (UNODC),,,,,line
 #16-3-2,notstarted,United Nations Office on Drugs and Crime (UNODC),,,,,line
@@ -219,7 +219,7 @@ United Nations Population Fund (UNFPA)",,,,"Adolescent birth rate per 1,000 wome
 #4-2-1,notstarted,United Nations Children&apos;s Fund (UNICEF),,,,,line
 #4-2-2,complete,UNESCO Institute for Statistics (UIS),,,,Percentage,line
 #4-3-1,complete,UNESCO Institute for Statistics (UIS),,,,Percentage,bar
-#4-4-1,notstarted,International Telecommunication Union (ITU),,,,,line
+#4-4-1,complete,International Telecommunication Union (ITU),,,,Percentage,bar
 #4-5-1,notstarted,UNESCO Institute for Statistics (UIS),,,,,line
 #4-6-1,notstarted,UNESCO Institute for Statistics (UIS),,,,,line
 #4-7-1,notstarted,"UNESCO Education Sector, Division for Peace and Sustainable Development, Section of Education for Sustainable Development (UNESCO-ED/PSD/ESD)
@@ -272,14 +272,14 @@ Organisation for Economic Co-operation and Development (OECD)",,,,,line
 United Nations Environment Programme (UNEP)
 Organisation for Economic Co-operation and Development (OECD)",,,,,line
 #7-1-1,complete,World Bank Group,,,,Percentage,bar
-#7-1-2,notstarted,World Health Organization (WHO),,,,,line
+#7-1-2,complete,World Health Organization (WHO),,,,Percentage,bar
 #7-2-1,notstarted,"International Energy Agency (IEA) 
 United Nations Statistics Division (UNSD) 
 International Renewable Energy Agency (IRENA)",,,,,line
 #7-3-1,notstarted,"International Energy Agency (IEA) 
 United Nations Statistics Division (UNSD)",,,,,line
 #7-a-1,notstarted,Organisation for Economic Co-operation and Development (OECD) and International Renewable Energy Agency (IRENA),,,,,line
-#7-b-1,notstarted,International Renewable Energy Agency (IRENA),,,,,line
+#7-b-1,complete,International Renewable Energy Agency (IRENA),,,,Watts per capita; megawatts,bar
 #8-1-1,complete,United Nations Statistics Division (UNSD),,,,Percentage,bar
 #8-10-1,notstarted,International Monetary Fund (STAFI - Financial Access Survey Team) ,,,,,line
 #8-10-2,complete,World Bank ,,,,Percentage,bar
